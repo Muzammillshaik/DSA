@@ -1,0 +1,180 @@
+arr=[10,12,15,30,45,19]
+max_val=arr[0]
+min_val=arr[0]
+for num in arr:
+    if num>max_val:
+        max_val=num
+    if num<min_val:
+        min_val=num
+print('maximum:',max_val)
+print('Minimum:',min_val)
+
+find the largest no. in an array.
+
+nums = list(map(int, input('Enter list:').split()))
+print('largest', max(nums))
+
+
+find the smallest no. in an array.
+
+nums = list(map(int, input('Enter list:').split()))
+print('largest', min(nums))
+
+
+find the second largest no. in an array.
+
+nums = list(map(int, input('Enter list:').split()))
+nums.sort()
+print(nums[-2])
+
+Find the second smallest number
+
+nums = list(map(int, input('Enter list:').split()))
+nums.sort()
+print(nums[2])
+
+
+Count how many numbers are even
+
+
+
+
+Count how many numbers are odd
+
+Calculate the sum of all elements
+
+Calculate the average of elements
+
+Print array in reverse order
+
+Find how many numbers are greater than 50
+
+
+
+
+find the largest no. in an array.
+
+arr=[10,10,20,30,30,40,50,60,60]
+
+largest=arr[0]
+for num in arr:
+    if num>largest:
+        largest=num
+print(f'largest:{largest}')
+
+find the smallest no. in an array.
+
+arr=[10,10,20,30,30,40,50,60,60]
+
+largest=arr[0]
+for num in arr:
+    if num<largest:
+        largest=num
+print(f'largest:{largest}')
+
+
+find the second largest no. in an array.
+
+arr = [10,10,20,30,30,40,50,60,60]
+
+first = float('-inf')
+second = float('-inf')
+for num in arr:
+    if num > first:
+        second = first
+        first = num
+    elif num > second and num != first:
+        second = num
+
+print("Second Largest:", second)
+
+
+Find the second smallest number
+
+arr = [10,20,30,30,40,50,60,60]
+
+first = float('-inf')
+second = float('-inf')
+for num in arr:
+    if num < first:
+        second = first
+        first = num
+    elif num < second and num != first:
+        second = num
+
+print("Second smallest:", second)
+
+
+arr = [10,20,30,30,40,50,60,60]
+
+first =float('inf')
+second = float('inf')
+for num in arr:
+    if num < first:
+        second = first
+        first = num
+    elif num < second and num != first:
+        second = num
+
+print("Second Smallest:", second)
+
+
+Count how many numbers are even
+
+arr = [10,20,30,30,40,50,60,60,31,43,55]
+
+even_arr=0
+for num in arr:
+    if num%2==0:
+       even_arr+=1
+print(even_arr)
+
+
+Count how many numbers are odd
+
+arr = [10,20,30,30,40,50,60,60,31,43,55]
+
+odd_arr=0
+for num in arr:
+    if num%2!=0:
+       odd_arr+=1
+print(odd_arr)
+
+
+Calculate the sum of all elements
+
+arr = [10,20,30,30,40,50,60,60,31,43,55]
+
+count=0
+for num in arr:
+    count+=1
+print(count)
+
+
+Calculate the average of elements
+
+arr = [10,20,30,30,40,50,60,60,31,43,55]
+
+arr1=0
+for num in arr:
+   arr1+=num
+print(arr1/len(arr))
+
+
+ Print array in reverse order
+
+arr = [10,20,30,30,40,50,60,60,31,43,55]
+
+print(arr[::-1])
+
+Find how many numbers are greater than 50
+
+
+arr = [10,20,30,30,40,50,60,60,31,43,55,55]
+
+count=0
+for num in arr:
+   if num>50:
+      count+=1
+print(count)
+
